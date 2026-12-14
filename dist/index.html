@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Detector — Архивный OCR</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="btn-toggle-sidebar" class="icon-btn" title="Скрыть/показать библиотеку (B)" aria-label="Библиотека">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+          </button>
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+            </span>
+            <span class="brand-name">Text Detector</span>
+            <span class="brand-tag">Архивный OCR</span>
+          </div>
+          <div id="active-doc-meta" class="doc-meta hidden">
+            <span class="meta-sep"></span>
+            <span id="active-doc-name" class="doc-title"></span>
+            <span id="badge-quality" class="pill hidden"></span>
+            <span id="badge-orient" class="pill pill-neutral hidden"></span>
+            <span id="badge-timing" class="pill pill-neutral hidden"></span>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button id="btn-health" class="status-pill status-checking" title="Проверить статус сервера">
+            <span class="status-dot"></span>
+            <span id="health-label">Подключение...</span>
+          </button>
+          <button id="btn-shortcuts" class="icon-btn" title="Горячие клавиши (?)" aria-label="Горячие клавиши">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </button>
+          <button id="btn-theme" class="icon-btn" title="Переключить тему" aria-label="Тема">
+            <svg id="icon-sun" class="hidden" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg id="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Body -->
+      <div class="workspace-body">
+        <!-- Left Sidebar: Library & Batch Queue -->
+        <aside id="sidebar" class="sidebar">
+          <div class="sidebar-header">
+            <span class="sidebar-title">Документы</span>
+            <span id="doc-count-badge" class="count-badge">0</span>
+          </div>
+
+          <div class="sidebar-actions">
+            <button id="btn-add-files" class="btn btn-primary btn-block">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <span>Добавить сканы</span>
+            </button>
+            <button id="btn-run-batch" class="btn btn-secondary btn-block hidden">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <span id="batch-label">Распознать все</span>
+            </button>
+          </div>
+
+          <div id="doc-list" class="doc-list">
+            <div class="doc-list-empty">
+              <span>Перетащите сканы сюда или нажмите «Добавить сканы»</span>
+            </div>
+          </div>
+
+          <div class="sidebar-footer">
+            <button id="btn-export-all" class="btn btn-ghost btn-block hidden">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Экспорт всех (.txt)</span>
+            </button>
+            <button id="btn-clear-all" class="btn btn-ghost btn-danger-text btn-block hidden">
+              Очистить список
+            </button>
+          </div>
+        </aside>
+
+        <!-- Main Stage -->
+        <main class="main-stage">
+          <!-- Empty Welcome Dropzone -->
+          <section id="empty-state" class="empty-state">
+            <div class="drop-card" id="drop-card">
+              <div class="drop-icon-wrap">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              </div>
+              <h1 class="empty-title">Загрузите архивные сканы</h1>
+              <p class="empty-subtitle">
+                Перетащите одно или несколько изображений в это окно, вставьте из буфера обмена (<code>Ctrl+V</code>) или выберите файлы на диске.
+              </p>
+              <div class="empty-actions">
+                <button id="btn-empty-pick" class="btn btn-primary btn-lg">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  <span>Выбрать файлы</span>
+                </button>
+              </div>
+              <div class="feature-chips">
+                <span class="chip">Автоповорот 0° / 90° / 180° / 270°</span>
+                <span class="chip">Усиление выцветших чернил</span>
+                <span class="chip">Подсветка строк и дораспознавание фрагментов</span>
+              </div>
+              <p class="empty-formats">Поддерживаются JPG, PNG, WEBP, BMP (до 24 МБ)</p>
+            </div>
+          </section>
+
+          <!-- Split Workbench -->
+          <section id="workbench" class="workbench hidden">
+            <!-- Left Pane: Document Viewer -->
+            <div id="viewer-pane" class="pane viewer-pane">
+              <div class="pane-toolbar">
+                <div class="toolbar-group">
+                  <button id="btn-recognize" class="btn btn-primary">
+                    <svg id="icon-run" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span class="spinner hidden" id="run-spinner"></span>
+                    <span id="btn-recognize-text">Распознать</span>
+                  </button>
+                  <button id="btn-rotate" class="btn btn-secondary" title="Повернуть изображение на 90° по часовой (R)">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+                    <span>Повернуть</span>
+                  </button>
+                </div>
+
+                <div class="toolbar-group">
+                  <button id="btn-toggle-boxes" class="btn btn-toggle active" title="Показать/скрыть рамки на скане (Space)">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="7" y1="16" x2="13" y2="16"/></svg>
+                    <span>Рамки</span>
+                  </button>
+                  <button id="btn-crop-mode" class="btn btn-toggle" title="Выделить область на скане для точечного распознавания (C)">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.13 1L6 16a2 2 0 0 0 2 2h15"/><path d="M1 6.13L16 6a2 2 0 0 1 2 2v15"/></svg>
+                    <span>Фрагмент</span>
+                  </button>
+
+                  <div class="zoom-group">
+                    <button id="btn-zoom-out" class="icon-btn-sm" title="Уменьшить">−</button>
+                    <button id="btn-zoom-fit" class="zoom-readout" title="Подогнать по размеру (0)">100%</button>
+                    <button id="btn-zoom-in" class="icon-btn-sm" title="Увеличить">+</button>
+                  </div>
+
+                  <div class="popover-anchor">
+                    <button id="btn-settings" class="icon-btn" title="Порог чувствительности детектора">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    </button>
+                    <div id="settings-popover" class="popover hidden">
+                      <div class="popover-title">Чувствительность детектора</div>
+                      <div class="slider-row">
+                        <input id="conf-slider" type="range" min="0.15" max="0.60" step="0.05" value="0.35" />
+                        <span id="conf-value" class="slider-val">0.35</span>
+                      </div>
+                      <div class="popover-presets">
+                        <button class="preset-btn" data-conf="0.25">Бледный скан (0.25)</button>
+                        <button class="preset-btn active" data-conf="0.35">Стандарт (0.35)</button>
+                        <button class="preset-btn" data-conf="0.45">Строгий (0.45)</button>
+                      </div>
+                      <p class="popover-hint">Ниже порог — больше найденных бледных слов; выше — меньше фонового шума.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Crop mode banner -->
+              <div id="crop-banner" class="crop-banner hidden">
+                <span>Режим фрагмента: обведите мышкой нужную область на скане для распознавания</span>
+                <button id="btn-exit-crop" class="btn-link">Отмена (Esc)</button>
+              </div>
+
+              <!-- Canvas Viewport -->
+              <div id="canvas-viewport" class="canvas-viewport">
+                <div id="canvas-stage" class="canvas-stage">
+                  <img id="scan-img" class="scan-img" alt="Скан документа" draggable="false" />
+                  <div id="boxes-layer" class="boxes-layer"></div>
+                  <div id="crop-selection" class="crop-selection hidden"></div>
+                </div>
+                <div id="viewer-loading" class="viewer-loading hidden">
+                  <div class="loading-card">
+                    <span class="spinner spinner-lg"></span>
+                    <div class="loading-title">Идёт распознавание...</div>
+                    <div id="loading-sub" class="loading-sub">Автоповорот, сегментация строк и чтение текста</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Resizable Divider -->
+            <div id="pane-resizer" class="pane-resizer" title="Потяните, чтобы изменить ширину панелей"></div>
+
+            <!-- Right Pane: Synchronized Editor -->
+            <div id="editor-pane" class="pane editor-pane">
+              <div class="pane-toolbar">
+                <div class="segmented" role="tablist">
+                  <button id="tab-lines" class="seg-btn active" role="tab">По строкам</button>
+                  <button id="tab-plain" class="seg-btn" role="tab">Сплошной текст</button>
+                </div>
+
+                <div class="toolbar-group">
+                  <button id="btn-copy" class="btn btn-secondary" title="Копировать текст (Ctrl+Shift+C)">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    <span>Копировать</span>
+                  </button>
+                  <button id="btn-download" class="btn btn-secondary" title="Скачать .txt">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Скачать .txt</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Crop result inline card -->
+              <div id="crop-result-card" class="crop-result-card hidden">
+                <div class="crop-result-head">
+                  <span>Распознанный фрагмент</span>
+                  <div class="crop-result-actions">
+                    <button id="btn-crop-copy" class="btn-mini">Копировать</button>
+                    <button id="btn-crop-append" class="btn-mini btn-mini-primary">Добавить в текст</button>
+                    <button id="btn-crop-close" class="icon-btn-xs" title="Закрыть">×</button>
+                  </div>
+                </div>
+                <div id="crop-result-text" class="crop-result-text"></div>
+              </div>
+
+              <!-- Editor Content -->
+              <div class="editor-body">
+                <div id="editor-placeholder" class="editor-placeholder">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+                  <p>Нажмите <strong>«Распознать»</strong>, чтобы расшифровать страницу.</p>
+                  <p class="placeholder-sub">После распознавания клик по строке подсветит её на скане, а любой текст можно отредактировать прямо здесь.</p>
+                </div>
+
+                <div id="lines-editor" class="lines-editor hidden"></div>
+
+                <textarea
+                  id="plain-editor"
+                  class="plain-editor hidden"
+                  spellcheck="true"
+                  placeholder="Здесь появится расшифрованный текст..."
+                ></textarea>
+              </div>
+
+              <div class="editor-footer">
+                <span id="stats-text">Строк: 0 · Слов: 0 · Символов: 0</span>
+                <span class="footer-hint">Клик по строке синхронизирован со сканом</span>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <!-- Global Drag Overlay -->
+    <div id="drag-overlay" class="drag-overlay hidden">
+      <div class="drag-overlay-box">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        <div>Отпустите файлы, чтобы добавить их в библиотеку</div>
+      </div>
+    </div>
+
+    <!-- Shortcuts Modal -->
+    <div id="shortcuts-modal" class="modal-backdrop hidden">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h3>Горячие клавиши</h3>
+          <button id="btn-close-shortcuts" class="icon-btn-sm">×</button>
+        </div>
+        <div class="shortcuts-list">
+          <div class="shortcut-row"><span>Загрузить файл из буфера</span><kbd>Ctrl + V</kbd></div>
+          <div class="shortcut-row"><span>Распознать текущий скан</span><kbd>Ctrl + Enter</kbd></div>
+          <div class="shortcut-row"><span>Повернуть скан на 90°</span><kbd>R</kbd></div>
+          <div class="shortcut-row"><span>Показать / скрыть рамки на скане</span><kbd>Space</kbd></div>
+          <div class="shortcut-row"><span>Режим выделения фрагмента</span><kbd>C</kbd></div>
+          <div class="shortcut-row"><span>Переместить строку вверх / вниз</span><kbd>Alt + ↑ / ↓</kbd></div>
+          <div class="shortcut-row"><span>Скрыть/показать библиотеку</span><kbd>B</kbd></div>
+          <div class="shortcut-row"><span>Масштаб по размеру окна</span><kbd>0</kbd></div>
+          <div class="shortcut-row"><span>Масштаб колёсиком / панорамирование</span><kbd>Колесо / Перетаскивание</kbd></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hidden File Input -->
+    <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp,image/bmp,image/gif" multiple class="hidden" />
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

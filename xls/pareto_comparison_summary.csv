@@ -1,0 +1,9 @@
+﻿model_name,family,vram_gb,cer_pct,wer_pct,word_ratio,time_sec,pareto_cer_time,pareto_wer_time,pareto_cer_vram
+"Старый kazars24 (слова, conf=0.5)",old,3.9,70.9,97.88,0.799,160.2,False,False,False
+"Старый kazars24 (слова, conf=0.35)",old,3.9,67.02,108.26,1.034,211.1,False,False,False
+kazars24 hybrid_lines (без LLM),kazars,1.6,39.01,107.87,1.351,33.3,False,False,False
+kazars24 full_lines v1 (без LLM),kazars,1.6,32.94,77.4,1.039,32.4,False,False,True
+kazars24 full_lines v1 + LLM 3B,kazars_llm,2.9,33.77,76.23,1.035,49.4,False,False,False
+kazars24 hybrid + VLM 3B,kazars_llm,3.6,39.33,102.86,1.312,166.43,False,False,False
+Kansallisarkisto (beam=1),kans,1.73,28.16,56.21,1.091,14.4,True,True,False
+Kansallisarkisto (beam=3),kans,1.73,26.97,54.09,1.084,17.8,True,True,True

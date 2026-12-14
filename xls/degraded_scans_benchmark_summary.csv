@@ -1,0 +1,5 @@
+﻿mode,seg_mode,correction_mode,pages,mean_cer_pct,mean_wer_pct,char_accuracy_pct,word_recall_ratio,avg_time_sec
+legacy_yolo,legacy_yolo,trocr_only,5,73.41,93.53,26.59,0.585,7.97
+trocr_only,hybrid_lines,trocr_only,5,50.64,101.57,49.36,1.078,21.34
+full_lines,full_lines,trocr_only,5,48.53,84.47,51.47,0.818,24.19
+trocr_llm,hybrid_lines,trocr_llm,5,51.17,101.57,48.83,1.073,38.78

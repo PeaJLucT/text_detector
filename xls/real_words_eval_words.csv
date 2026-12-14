@@ -1,0 +1,501 @@
+﻿image_path,ground_truth,predicted,cer,wer
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_1.jpg,Из,Из,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_2.jpg,архива,дохива,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_3.jpg,П.,Р.,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_4.jpg,П.,П.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_5.jpg,Бажова,Базсова,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_6.jpg,Письма,Гигама,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_7.jpg,крестьян,крестьянь,0.125,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_8.jpg,в,в,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_9.jpg,«Крестьянскую,Престьянскую,0.15384615384615385,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_10.jpg,газету»,газету,0.14285714285714285,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_11.jpg,рукописных,рукописные,0.1,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_12.jpg,листов -,листв.,0.375,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_13.jpg,446,у46,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_14.jpg,Машинописных -,мешлитесть,0.8571428571428571,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_15.jpg,22,2,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_16.jpg,1927,1997,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_1/img_17.jpg,г.,2.,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_1.jpg,В,СЗ,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_2.jpg,крест.,прест.,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_3.jpg,Редакцию,Даданций,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_4.jpg,Газеты,Газет,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_5.jpg,Прошу,Пошу,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_6.jpg,поместить,пошения,0.5555555555555556,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_7.jpg,статью,Сигинб. ж,1.5,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_8.jpg,в,све,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_9.jpg,вашей,вашем,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_10.jpg,газете,газейе,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_11.jpg,крестьянин,преойление,0.6,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_12.jpg,дер,Рут,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_13.jpg,Никольской,рикольском,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_14.jpg,тогоже,тогоше оре,0.8333333333333334,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_15.jpg,Ламенкого,А аменяного,0.4444444444444444,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_16.jpg,раиона,замони,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_17.jpg,Ишимского,Ишимокого,0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_18.jpg,округа,скруги,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_19.jpg,Грябенской,Граябликай,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_10/img_20.jpg,Василии,Восими,0.42857142857142855,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_1.jpg,Свердловск.,Свердловск.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_2.jpg,"""Крестьянской газеты"".","""Крей бянской газеры.",0.22727272727272727,1.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_3.jpg,Я,я,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_4.jpg,ученик,ученик,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_5.jpg,гл.,чи.,0.6666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_6.jpg,к. м,к. м,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_7.jpg,уезжаю,Цезжаю,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_8.jpg,В с.,В с.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_9.jpg,Иев,члев,0.6666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_10.jpg,"лево,","лево,",0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_11.jpg,Ярко,Язако,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_12.jpg,вского,вского,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_13.jpg,района,зайона,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_14.jpg,",",л.,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_15.jpg,Тюменского,Поюменского,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_16.jpg,"круга,.","округа,",0.2857142857142857,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_17.jpg,Ученик,Ученик,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_18.jpg,Белоеж,Белость,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_19.jpg,ин,ин,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_20.jpg,Вл.,Вол.,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_11/img_21.jpg,Ал.,Дл.,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_1.jpg,всего,в сего,0.2,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_2.jpg,8 эгзем.,8 эгём.,0.25,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_3.jpg,да,да,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_4.jpg,надо,над:,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_5.jpg,составить,составшо,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_6.jpg,отчет,отчей,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_7.jpg,да,дел,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_8.jpg,программ,програми,0.125,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_9.jpg,статистики,старостивич,0.4,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_10.jpg,за,за,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_11.jpg,помнить,полишь,0.42857142857142855,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_12.jpg,а,ч,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_13.jpg,завтра,завтра,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_14.jpg,н,за,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_15.jpg,алом,амом,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_16.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_17.jpg,когда,когда,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_18.jpg,будет.,будет.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_19.jpg,пока,покая,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_20.jpg,все,все,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_21.jpg,это,Это,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_22.jpg,робо,рабо,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_23.jpg,тал,тал,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_24.jpg,и,или,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_25.jpg,вечер,вечу,0.4,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_26.jpg,на,на,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_27.jpg,дворе.,дьфя.,0.6666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_28.jpg,по,по,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_29.jpg,шел,шел,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_30.jpg,по,по,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_31.jpg,ял.,ел.,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_32.jpg,и,ги,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_33.jpg,Утомлений,Уриаличеной,0.6666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_34.jpg,еще,ет е,0.6666666666666666,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_35.jpg,пришол,примол,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_36.jpg,в сост,в соет,0.16666666666666666,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_37.jpg,уже,эря,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_38.jpg,темнеет,реммеет,0.2857142857142857,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_39.jpg,в,в,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_40.jpg,совете,совере,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_41.jpg,мижики,минсии,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_42.jpg,сидят шутят,сидят жиря-,0.36363636363636365,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_43.jpg,друг,друг,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_44.jpg,над,пещ,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_45.jpg,другом.,другом.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_46.jpg,ищут,пиули,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_48.jpg,сем,сем,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_49.jpg,го,го,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_50.jpg,тут,туг,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_51.jpg,же,же,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_52.jpg,ту,бому,1.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_54.jpg,приходит,прикодий,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_55.jpg,зямлему. надо подводу.,замлеме надо подводую ду,0.3181818181818182,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_56.jpg,а,ол,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_57.jpg,сель,воиши,1.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_58.jpg,ский,сель,0.75,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_59.jpg,Уехал,екий,0.8,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_60.jpg,на,Мал,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_61.jpg,паре,на,0.75,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_64.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_66.jpg,и,п.,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_67.jpg,нек,нек,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_68.jpg,то,то,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_69.jpg,неедетят. токда,недетят. токда,0.06666666666666667,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_70.jpg,пред,пред.,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_72.jpg,на,па,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_73.jpg,пал,пал,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_74.jpg,на,и ог,2.0,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_76.jpg,Утя говорят,путя говорят,0.18181818181818182,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_77.jpg,лоша,его иса,1.25,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_78.jpg,дома,добма,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_79.jpg,нет,нет,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_80.jpg,приеха,приеха,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_81.jpg,л,ил,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_82.jpg,споля,слом,0.6,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_83.jpg,и,ил,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_84.jpg,свел.,свел.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_86.jpg,беги,беги,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_87.jpg,бегом,бе го м,0.4,3.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_88.jpg,вези,веди,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_89.jpg,бежать,бежать,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_91.jpg,и,чт,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_92.jpg,от,оч,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_93.jpg,землемера,землемера.,0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_94.jpg,далеко,делеко,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_95.jpg,пока,по ка,0.25,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_96.jpg,хожу,рысу,0.75,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_97.jpg,вовсе,вовсе,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_98.jpg,темно,ремия,0.6,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_99.jpg,будет,будёт,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_100.jpg,и,и,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_101.jpg,я так сегод,Я так сегу,0.2727272727272727,0.6666666666666666
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_102.jpg,ня,пя,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_105.jpg,иди,иди,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_106.jpg,мать,мать,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_107.jpg,перемать,перемать,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_108.jpg,скорее,скори,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_110.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_111.jpg,аривает.,аривей.,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_113.jpg,что,что,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_114.jpg,больше,больше,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_115.jpg,неко,нект,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_116.jpg,го,го,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_117.jpg,что,что,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_118.jpg,не,эл.,1.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_120.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_121.jpg,куда,куда,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_122.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_123.jpg,бывали.,бывали.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_125.jpg,что,что,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_126.jpg,мать,мать,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_127.jpg,перелсать,перялать,0.2222222222222222,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_128.jpg,не тибя,не табя,0.14285714285714285,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_129.jpg,что,что,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_130.jpg,ли,ли,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_131.jpg,говорят,говорят,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_132.jpg,иди,иди,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_133.jpg,живо,живо,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_134.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_135.jpg,разговаривал,разговарових,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_136.jpg,что,что,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_137.jpg,член,гли,0.75,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_138.jpg,сель,силь,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_140.jpg,другие,другие,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_141.jpg,какой,К мный,1.0,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_142.jpg,пришлет,примя,0.5714285714285714,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_143.jpg,кажет.,Кажет.,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_144.jpg,тогда,тогда,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_145.jpg,пред,пред.,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_146.jpg,вовсе,вывсе,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_147.jpg,напустился,напудился,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_148.jpg,айда,ай да,0.25,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_149.jpg,матвого,мазвого,0.14285714285714285,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_150.jpg,живо.,живо.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_151.jpg,пришлось,прилось,0.125,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_153.jpg,не,ни,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_154.jpg,солоно,солоно,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_155.jpg,хлебави,х лебавит,0.2857142857142857,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_156.jpg,шагато за,глагать за,0.3333333333333333,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_157.jpg,лошадью.,лошадью.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_158.jpg,а,ох,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_159.jpg,когда,когда,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_160.jpg,приехал,приехал,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_161.jpg,в,в,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_162.jpg,совете,совете,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_163.jpg,уже,уже,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_164.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_165.jpg,кого,кого,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_166.jpg,нет,ней,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_167.jpg,пришлось,пришлось,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_168.jpg,ехать обратно,скать образно,0.23076923076923078,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_169.jpg,и,и,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_170.jpg,опять,онят,0.4,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_171.jpg,свет,свят,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_178.jpg,опять,онять,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_179.jpg,да,да,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_180.jpg,на,на,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_181.jpg,поле,поле,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_182.jpg,ехать.,счейь.,0.6666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_183.jpg,трепал,Тре нал,0.5,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_184.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_185.jpg,без,бяз,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_186.jpg,тому,томку,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_187.jpg,вот,вот,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_188.jpg,как,как,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_189.jpg,потчуют,потчуют,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_190.jpg,нашего,нашего,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_191.jpg,брата,бзвещ,0.8,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_192.jpg,все,в се,0.3333333333333333,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_193.jpg,наши,полии,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_194.jpg,работы,работы,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_195.jpg,и,и,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_196.jpg,старанья.,старьения.,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_198.jpg,больше,большя,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_201.jpg,того,того,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_202.jpg,больше,больше,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_203.jpg,и,и,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_204.jpg,толкают а,толкают е,0.1111111111111111,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_205.jpg,кто,кро,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_206.jpg,в,в,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_207.jpg,совете,савете,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_208.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_209.jpg,быват тот,быва; тот,0.1111111111111111,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_210.jpg,жевет,"жевет,",0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_211.jpg,спокоен.,спо коен.,0.125,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_213.jpg,Село,село,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_12/img_218.jpg,Сель,сель,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_1.jpg,се,се,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_2.jpg,необходимое.,необходимое.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_3.jpg,Потребитель вредность,Потребитель вредность,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_10.jpg,"знает,","знает,",0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_11.jpg,но,но,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_12.jpg,расходует,расходует,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_13.jpg,свои копейки,свои котейки,0.08333333333333333,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_14.jpg,на,на,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_15.jpg,сторо,сторо,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_16.jpg,не,"не,",0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_17.jpg,что,что,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_18.jpg,часто,часто,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_19.jpg,иного,инаго,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_20.jpg,выхода,выходи,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_21.jpg,нет.,нет.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_22.jpg,"Но,","Но,",0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_23.jpg,а,се,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_24.jpg,между,между,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_25.jpg,"тем,","тем,",0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_26.jpg,должна,должна,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_27.jpg,быть,быть,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_28.jpg,"така, чтобы","така, чтобы",0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_29.jpg,она от-,она от-,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_30.jpg,вечала,вечала,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_31.jpg,практически,Практически,0.09090909090909091,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_32.jpg,потребностям,Ботребностям,0.08333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_33.jpg,крестьянина-потребителя,Крестьянина-потребытеля,0.08695652173913043,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_34.jpg,и,н.,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_35.jpg,вовсе,Овсе,0.4,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_13/img_36.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_1.jpg,В,В,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_2.jpg,Редкцию,Редкцию,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_3.jpg,областной,областный,0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_4.jpg,газеты,газеты,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_5.jpg,Хорошо,Хороше,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_6.jpg,снизили,сназили,0.14285714285714285,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_7.jpg,цены,цени,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_8.jpg,В,БВВ,2.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_9.jpg,Килачевском,Килачевском,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_10.jpg,Д.,Д.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_11.jpg,П. О.,п.о.,0.6,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_12.jpg,цены,цены,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_13.jpg,на,на,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_14.jpg,товары,товары,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_15.jpg,после сниженья,"послеснижения,",0.21428571428571427,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_17.jpg,стали,стала,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_18.jpg,еще,еще,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_19.jpg,выше.,выше,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_20.jpg,обуточные,обуточные,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_21.jpg,переда,переда,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_22.jpg,из,из,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_23.jpg,красной,красный,0.14285714285714285,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_24.jpg,кожи,Кожи,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_25.jpg,до,до,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_26.jpg,сниженья,снизрены,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_27.jpg,85 коп.,85 коп.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_28.jpg,а,а,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_29.jpg,теперь,теперь,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_30.jpg,1 р. 10 к и до 1 р. 20,(АА к идо гря,0.6363636363636364,0.8888888888888888
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_31.jpg,семечки,семечки,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_32.jpg,до,до,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_33.jpg,сниженья,снинеенья,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_34.jpg,10 к,10 к,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_35.jpg,за,за,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_36.jpg,400 гр.,400 гр.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_37.jpg,а,О,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_38.jpg,теперь,теперь,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_39.jpg,11 к за,Ик за,0.42857142857142855,0.6666666666666666
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_40.jpg,400 гр,409гр,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_41.jpg,Стало,Стало,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_42.jpg,быть,быть,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_43.jpg,для,для,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_44.jpg,нашего,нашего,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_45.jpg,кооператива,Кооператива,0.09090909090909091,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_46.jpg,закон,закои,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_47.jpg,о,о,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_48.jpg,сниженье,снижене,0.125,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_49.jpg,цен,цен,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_50.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_51.jpg,касается,касается,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_52.jpg,10/14 242,го/т.,0.8888888888888888,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_53.jpg,Деревня,оверевня,0.2857142857142857,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_54.jpg,фоминская,ороминствая,0.4444444444444444,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_55.jpg,Килачевский,Килачевский,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_56.jpg,с/с,Се,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_57.jpg,Ирб-заводского,Ирб-заводского,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_58.jpg,района,рамана,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_59.jpg,Ирбитского,Ирбитскаю,0.3,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_60.jpg,округа,округа,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_61.jpg,Фоминцов,фоминцов,0.125,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_14/img_62.jpg,Илья Иванов.,Имя Иванов.,0.16666666666666666,0.5
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_1.jpg,В,В,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_2.jpg,Редакцию,Резанцию,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_3.jpg,Уральской,Уральской,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_4.jpg,Областной,областной,0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_5.jpg,Крестьянской,Крестьянской,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_6.jpg,Газеты,Разейсы,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_7.jpg,Вновь,13 новь-,0.8,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_8.jpg,мытское,"мытское,",0.14285714285714285,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_9.jpg,Талицкого,Талицикого,0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_10.jpg,р.,р.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_11.jpg,Тюменского,Променского,0.3,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_12.jpg,окр.,Огр,0.75,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_13.jpg,выс.,вые.,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_14.jpg,Дол.,Дол.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_15.jpg,Серловс,Серкобе,0.42857142857142855,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_16.jpg,с/c.,Ус.,0.75,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_17.jpg,Захарова,Зальробе,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_18.jpg,Макара,Мандра,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_19.jpg,Герасимовича,Герассимовича,0.08333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_20.jpg,Заявление,Зазвление,0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_21.jpg,На,На,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_22.jpg,1926,1996,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_23.jpg,27,27,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_24.jpg,налоговой,налоговой,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_25.jpg,год.,год.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_26.jpg,в,8,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_27.jpg,моем,моем,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_28.jpg,хозяйстве,бозяйстве,0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_29.jpg,было,было,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_30.jpg,в,В,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_31.jpg,фактичес-,орантичес.,0.4444444444444444,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_32.jpg,ком,Ком,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_33.jpg,пользование,пользование,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_34.jpg,посева,посева,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_35.jpg,5.25д.,25.25 г.,0.5,2.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_36.jpg,На,На,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_37.jpg,основание,основание,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_38.jpg,распоряже-,распоряние-,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_39.jpg,ния,ния,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_40.jpg,Талицкого,Тамукё,0.6666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_41.jpg,райисполкома,райнеполнома,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_42.jpg,Сельской,Сельской,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_43.jpg,учет,учей,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_44.jpg,налоговой,налоговой,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_45.jpg,комис.,колис.,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_46.jpg,Кокуйского,Копуйского,0.1,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_47.jpg,с/с.,с/с.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_48.jpg,был,был,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_49.jpg,произведен,произведен,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_50.jpg,посева,посева,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_51.jpg,повсеместно,повиместно,0.18181818181818182,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_52.jpg,по,по,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_53.jpg,с/с.,ср.,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_54.jpg,и,и,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_55.jpg,так,так,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_56.jpg,же,же,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_57.jpg,унас,унал,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_58.jpg,при,при,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_59.jpg,обмере,обмере,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_60.jpg,в,В,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_61.jpg,моем,моем,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_62.jpg,хозяйстве,лозяйстве,0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_63.jpg,лишнего,лижнего,0.14285714285714285,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_64.jpg,обнаружено,обнаружино,0.1,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_65.jpg,1,1,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_66.jpg,десятина,десятина,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_67.jpg,посева.,посева.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_68.jpg,Вся,Вся,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_69.jpg,ссумма,ссумма,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_70.jpg,ущагося,ущагод,0.2857142857142857,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_71.jpg,с,с,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_72.jpg,меня,мяния,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_73.jpg,налога,налогё,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_74.jpg,за,зе,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_75.jpg,-1926,1992-,0.6,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_76.jpg,27,я,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_77.jpg,год,год,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_78.jpg,была,была,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_79.jpg,уплачено,уплачено,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_80.jpg,полнос-,полное,0.2857142857142857,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_81.jpg,тью,тьо,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_82.jpg,и,и,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_83.jpg,я,я,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_84.jpg,ожидал,огиидал,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_85.jpg,из,из,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_86.jpg,с/с,ср.,0.6666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_87.jpg,окладной,окладной,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_88.jpg,лист,лист,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_89.jpg,"наруки,","наруки,",0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_90.jpg,вместо,вместо,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_91.jpg,этого,эпого,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_92.jpg,мне,мне,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_93.jpg,председатель,председатель,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_94.jpg,Серковского,Серновстваю,0.45454545454545453,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_95.jpg,с/с,де.,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_96.jpg,"объявил,",обявал,0.375,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_97.jpg,что,это,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_98.jpg,у,у,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_99.jpg,тебя,тобя,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_100.jpg,надбавки,назбавни,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_101.jpg,за,за,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_102.jpg,скрытый,скрытый,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_103.jpg,обьекты,объекты,0.14285714285714285,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_104.jpg,обложения,обложени),0.1111111111111111,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_105.jpg,посе-,посе,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_106.jpg,ва,вее,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_107.jpg,2.81 д.,2.81д.,0.14285714285714285,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_108.jpg,в,8,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_109.jpg,сумме,сумис,0.4,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_110.jpg,25,25,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_111.jpg,руб.,Груб.,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_112.jpg,96,96,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_113.jpg,коп..,Кон.,0.6,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_114.jpg,Тогда,Тогда,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_115.jpg,меня,мену,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_116.jpg,взяло,в 3 го,0.8,3.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_117.jpg,сомнение,сомнение,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_118.jpg,как,как,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_119.jpg,это,Это,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_120.jpg,могло,могло,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_121.jpg,получится.,получитер.,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_122.jpg,Предс.,Презс.,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_123.jpg,с/сов.,деов.,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_124.jpg,мне,Герне,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_125.jpg,сказал.,сказал.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_126.jpg,что,это,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_127.jpg,обетом,обстом,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_128.jpg,нужно,нужно,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_129.jpg,справиться,справится.,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_130.jpg,в,во,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_131.jpg,Кокуйском,колезиском,0.5555555555555556,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_132.jpg,"с/сов,","сров,",0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_133.jpg,так,так,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_134.jpg,как,как,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_135.jpg,про,про,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_136.jpg,это,Это,0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_137.jpg,дело,дего,0.25,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_138.jpg,должен,должей,0.16666666666666666,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_139.jpg,знать,знать,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_140.jpg,Кокуйский,"копуйский,",0.3333333333333333,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_141.jpg,с/сов,сров.,0.6,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_142.jpg,потомучто,потоянучто,0.2222222222222222,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_143.jpg,обмер,обмезр,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_144.jpg,был,был,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_145.jpg,произведён,произведён,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_146.jpg,Кокуйским,Колуйскии,0.2222222222222222,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_147.jpg,с/с.,ср.,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_148.jpg,Серковского,Серновского,0.09090909090909091,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_149.jpg,с/с.,ср.,0.5,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_150.jpg,в то,в то,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_151.jpg,время,време,0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_152.jpg,не,не,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_153.jpg,существовало.,существовало.,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_154.jpg,я,я,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_155.jpg,обратился,обратилед,0.2222222222222222,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_156.jpg,"туда,","пуда,",0.2,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_157.jpg,там,там,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_158.jpg,мне,мне,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_159.jpg,сказали,сказали,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_160.jpg,что,что,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_161.jpg,в,в,0.0,0.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_162.jpg,Кокуйским,Конедиским,0.4444444444444444,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_163.jpg,с/с,де:,1.0,1.0
+C:/Users/SharagaPrime/Downloads/Images/CuttenWords/32_2/img_164.jpg,подрукам,подружам,0.125,1.0

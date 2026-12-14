@@ -1,0 +1,22 @@
+node_modules/
+build/
+venv/
+text_recognition_model/model/
+text_recognition_model/model_lines/
+text_recognition_model/model_kansallisarkisto/model.safetensors
+*.safetensors
+*.pt
+*.zip
+cvat_export_2761_precision/
+Dataset/
+real_dataset/
+sample_pages/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+__pycache__/
+museum's  photo examples/
+older website/
+website project/
